@@ -1,0 +1,6 @@
+{
+  "name": "STREET KING GAMES",
+  "description": "Play free original 3D and HTML5 browser games across Racing, Open World, Bike, Action, Adventure, Arcade, Puzzle, and Sports on desktop and Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
